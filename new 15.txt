@@ -1,0 +1,226 @@
+TEST, RELEASE, PLAN, CODE 
+
+build nu face ca foloseste py , ca javascript
+
+din azure devops -> le au migrat in git hub enterprise
+
+local  ce am in vscode
+
+remote in github
+
+git clone --branch
+
+
+1. ce politici sa pun pe branch (main) in github
+
+pull request - imi adaug modificarile la codul sursa
+request to the maintainer of a repository to pull in some code.
+eu am niste modificari pe un cod si imi ofer schimbarile ownerului de repository, creez si submit un pull request. 
+ownerul poate sa accepte, refuze sau sa ceara mai multe schimbari 
+
+
+
+2. sa gasesc un repo open source si sa il clonez pe local in vscode
+
+
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT
+$ git clone 
+fatal: You must specify a repository to clone.
+
+usage: git clone [<options>] [--] <repo> [<dir>]
+
+    -v, --[no-]verbose    be more verbose
+    -q, --[no-]quiet      be more quiet
+    --[no-]progress       force progress reporting
+    --[no-]reject-shallow don't clone shallow repository
+    -n, --no-checkout     don't create a checkout
+    --checkout            opposite of --no-checkout
+    --[no-]bare           create a bare repository
+    --[no-]mirror         create a mirror repository (implies --bare)
+    -l, --[no-]local      to clone from a local repository
+    --no-hardlinks        don't use local hardlinks, always copy
+    --hardlinks           opposite of --no-hardlinks
+    -s, --[no-]shared     setup as shared repository
+    --[no-]recurse-submodules[=<pathspec>]
+                          initialize submodules in the clone
+    --[no-]recursive ...  alias of --recurse-submodules
+    -j, --[no-]jobs <n>   number of submodules cloned in parallel
+    --[no-]template <template-directory>
+                          directory from which templates will be used
+    --[no-]reference <repo>
+                          reference repository
+    --[no-]reference-if-able <repo>
+                          reference repository
+    --[no-]dissociate     use --reference only while cloning
+    -o, --[no-]origin <name>
+                          use <name> instead of 'origin' to track upstream
+    -b, --[no-]branch <branch>
+                          checkout <branch> instead of the remote's HEAD
+    --[no-]revision <rev> clone single revision <rev> and check out
+    -u, --[no-]upload-pack <path>
+                          path to git-upload-pack on the remote
+    --[no-]depth <depth>  create a shallow clone of that depth
+    --[no-]shallow-since <time>
+                          create a shallow clone since a specific time
+    --[no-]shallow-exclude <ref>
+                          deepen history of shallow clone, excluding ref
+    --[no-]single-branch  clone only one branch, HEAD or --branch
+    --[no-]tags           clone tags, and make later fetches not to follow them
+    --[no-]shallow-submodules
+                          any cloned submodules will be shallow
+    --[no-]separate-git-dir <gitdir>
+                          separate git dir from working tree
+    --[no-]ref-format <format>
+                          specify the reference format to use
+    -c, --[no-]config <key=value>
+                          set config inside the new repository
+    --[no-]server-option <server-specific>
+                          option to transmit
+    -4, --ipv4            use IPv4 addresses only
+    -6, --ipv6            use IPv6 addresses only
+    --[no-]filter <args>  object filtering
+    --[no-]also-filter-submodules
+                          apply partial clone filters to submodules
+    --[no-]remote-submodules
+                          any cloned submodules will use their remote-tracking branch
+    --[no-]sparse         initialize sparse-checkout file to include only files at root
+    --[no-]bundle-uri <uri>
+                          a URI for downloading bundles before fetching from origin remote
+
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT
+$ git clone https://github.com/Aise181990/TechIT.git 
+Cloning into 'TechIT'...
+remote: Enumerating objects: 3, done.
+remote: Counting objects: 100% (3/3), done.
+remote: Compressing objects: 100% (2/2), done.
+remote: Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+Receiving objects: 100% (3/3), done.
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT
+$ cd TechIT/
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (main)     
+$ git branch
+* main
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (main)     
+$ git branch devops_test
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (main)     
+$ git branch
+  devops_test
+* main
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (main)     
+$ git checkout devops_test
+Switched to branch 'devops_test'
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        folder2
+
+nothing added to commit but untracked files present (use "git add" to track)
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git add .
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git status
+On branch devops_test
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+        new file:   AiseIusmen.txt
+
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git commit -m "primul meu commit"
+[devops_test 4d181c9] primul meu commit
+ 1 file changed, 1 insertion(+)
+ create mode 100644 AiseIusmen.txt
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git push 
+fatal: The current branch devops_test has no upstream branch.
+To push the current branch and set the remote as upstream, use
+
+    git push --set-upstream origin devops_test
+
+To have this happen automatically for branches without a tracking
+upstream, see 'push.autoSetupRemote' in 'git help config'.
+
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git push --set-upstream origin devops_test
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/Aise181990/TechIT.git/' - m-am reconectat la contul de vscode
+
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git push --set-upstream origin devops_test
+info: please complete authentication in your browser...
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 300 bytes | 100.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: 
+remote: Create a pull request for 'devops_test' on GitHub by visiting:
+remote:      https://github.com/Aise181990/TechIT/pull/new/devops_test
+remote:
+To https://github.com/Aise181990/TechIT.git
+ * [new branch]      devops_test -> devops_test
+branch 'devops_test' set up to track 'origin/devops_test'.
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+
+12.08.2025
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ pwd
+/c/Users/axiusmen/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT
+
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git add .
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git add folder2 
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$
+git commit -m "al 2lea meu commit"
+[devops_test 8e4e12c] al 2lea meu commit
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 folder2
+ 
+ 
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git status
+On branch devops_test
+Your branch is ahead of 'origin/devops_test' by 1 commit.
+  (use "git push" to publish your local commits)
+
+nothing to commit, working tree clean
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git push 
+Enumerating objects: 4, done.
+Counting objects: 100% (4/4), done.
+Delta compression using up to 12 threads
+Compressing objects: 100% (2/2), done.
+Writing objects: 100% (3/3), 311 bytes | 155.00 KiB/s, done.
+Total 3 (delta 0), reused 0 (delta 0), pack-reused 0 (from 0)
+To https://github.com/Aise181990/TechIT.git
+   4d181c9..8e4e12c  devops_test -> devops_test
+   
+   
+   
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (devops_test)
+$ git checkout main
+Switched to branch 'main'
+Your branch is up to date with 'origin/main'.
+
+axiusmen@RO-F5VLKR3 MINGW64 ~/OneDrive - Molson Coors Brewing Company/Desktop/TechIT/TechIT (main)
